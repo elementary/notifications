@@ -1,8 +1,14 @@
+io.elementary.notifications (9.0.0) resolute; urgency=medium
+
+  * Release 9.0.0
+
+ -- Danielle Foré <danielle@elementary.io>  Thu, 17 Dec 2026 10:03:15 -0800
+
 io.elementary.notifications (8.1.2) noble; urgency=medium
 
   * Release 8.1.2
 
- -- Danielle Foré<danielle@elementary.io>  Wed, 26 Nov 2025 10:04:31 -0800
+ -- Danielle Foré <danielle@elementary.io>  Wed, 26 Nov 2025 10:04:31 -0800
 
 io.elementary.notifications (8.1.1) noble; urgency=medium
 
